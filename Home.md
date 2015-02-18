@@ -41,7 +41,8 @@ You will need to follow 4 steps:
 ### 3 - Deploying Bosh
 
 1. Target microbosh: `bosh target 10.10.1.6` (default username and pass: admin/admin)
-1. Find latest Regular and HVM Ubuntu light stemcells from: 
+1. Find latest Regular and HVM Ubuntu light stemcells from: http://bosh_artifacts.cfapps.io/
+
 1. Upload stemcells:
 
 ```
