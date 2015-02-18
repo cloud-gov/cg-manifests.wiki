@@ -40,8 +40,23 @@ You will need to follow 4 steps:
 
 ### 3 - Deploying Bosh
 
+1. Install Postgres CLI: `sudo apt-get install postgresql-client-common postegres-client`
+1. Connect to Postgres: `psql -h RDS_HOST -U cfdb ccdb`
+1. Create Databases and add extensions:
+
+```
+CREATE DATABASE uaadb;
+CREATE DATABASE bosh;
+
+CREATE EXTENSION IF NOT EXISTS citext;
+\connect uaadb;
+CREATE EXTENSION IF NOT EXISTS citext;
+\connect bosh;
+CREATE EXTENSION IF NOT EXISTS citext;
+```
+
 1. Target microbosh: `bosh target 10.10.1.6` (default username and pass: admin/admin)
-1. Find latest Regular and HVM Ubuntu light stemcells from: http://bosh_artifacts.cfapps.io/
+1. Find latest Regular and HVM Ubuntu light stemcells as well as the latest release from: http://bosh_artifacts.cfapps.io/
 
 1. Upload stemcells:
 
@@ -49,3 +64,16 @@ You will need to follow 4 steps:
 bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz
 bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-hvm-ubuntu-trusty-go_agent.tgz
 ```
+
+1. Upload release:
+
+```
+bosh upload release https://s3.amazonaws.com/bosh-jenkins-artifacts/release/bosh-2847.tgz
+```
+
+1. Go to the `bosh` folder of this repo and fill in the secrets: `cp secrets.example.yml secrets.yml`
+1. Generate the manifest: `./generate.sh`
+1. Set the manifest in bosh: `bosh deployment ./manifest.yml`
+1. Deploy bosh: `bosh deploy`
+
+
