@@ -3,10 +3,11 @@ Assumptions:
 - RDS for DB
 
 You will need to follow 4 steps:
+
 1. Create the stack
-2. Deploy MicroBosh
-3. Deploy Bosh
-4. Deploy CloudFoundry
+1. Deploy MicroBosh
+1. Deploy Bosh
+1. Deploy CloudFoundry
 
 ### 1 - Creating the stack
 
@@ -14,7 +15,9 @@ You will need to follow 4 steps:
 1. Create a Stack in Cloudformation with the `cloudformation.json` template
 1. Wait, RDS takes a while to spin up
 
-### 2 - Deploying MicroBosh (from http://bosh.io/docs/deploy-microbosh-to-aws.html)
+### 2 - Deploying MicroBosh
+(from http://bosh.io/docs/deploy-microbosh-to-aws.html)
+
 1. SSH to the Jumpbox
 1. Install Bosh CLI:
 
