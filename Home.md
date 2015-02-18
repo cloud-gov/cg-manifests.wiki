@@ -60,16 +60,16 @@ CREATE EXTENSION IF NOT EXISTS citext;
 
 1. Upload stemcells:
 
-```
-bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz
-bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-hvm-ubuntu-trusty-go_agent.tgz
-```
+ ```
+ bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz
+ bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-hvm-ubuntu-trusty-go_agent.tgz
+ ```
 
 1. Upload release:
 
-```
-bosh upload release https://s3.amazonaws.com/bosh-jenkins-artifacts/release/bosh-2847.tgz
-```
+ ```
+ bosh upload release https://s3.amazonaws.com/bosh-jenkins-artifacts/release/bosh-2847.tgz
+ ```
 
 1. Go to the `bosh` folder of this repo and fill in the secrets: `cp secrets.example.yml secrets.yml`
 1. Generate the manifest: `./generate.sh`
