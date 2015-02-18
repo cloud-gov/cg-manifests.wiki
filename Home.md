@@ -77,3 +77,16 @@ You will need to follow 4 steps:
 1. Deploy bosh: `bosh deploy`
 
 
+## 4- Deploy Cloud Foundry
+1. Connect to bosh: `bosh target 10.10.1.7` (username and password: admin/admin)
+1. Find latest Regular and HVM Ubuntu light stemcells from: http://bosh_artifacts.cfapps.io/
+
+1. Upload stemcells:
+
+ ```
+ bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz
+ bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-hvm-ubuntu-trusty-go_agent.tgz
+ ```
+1. Clone Cloud Foundry release from https://github.com/cloudfoundry/cf-release
+1. Upload release from `cf-release` folder: `bosh upload release releases/cf-200.yml` (use latest or desired version)
+1. 
