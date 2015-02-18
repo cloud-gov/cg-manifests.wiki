@@ -44,16 +44,16 @@ You will need to follow 4 steps:
 1. Connect to Postgres: `psql -h RDS_HOST -U cfdb ccdb`
 1. Create Databases and add extensions:
 
-```
-CREATE DATABASE uaadb;
-CREATE DATABASE bosh;
-
-CREATE EXTENSION IF NOT EXISTS citext;
-\connect uaadb;
-CREATE EXTENSION IF NOT EXISTS citext;
-\connect bosh;
-CREATE EXTENSION IF NOT EXISTS citext;
-```
+ ```
+ CREATE DATABASE uaadb;
+ CREATE DATABASE bosh;
+ 
+ CREATE EXTENSION IF NOT EXISTS citext;
+ \connect uaadb;
+ CREATE EXTENSION IF NOT EXISTS citext;
+ \connect bosh;
+ CREATE EXTENSION IF NOT EXISTS citext;
+ ```
 
 1. Target microbosh: `bosh target 10.10.1.6` (default username and pass: admin/admin)
 1. Find latest Regular and HVM Ubuntu light stemcells as well as the latest release from: http://bosh_artifacts.cfapps.io/
