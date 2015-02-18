@@ -89,4 +89,7 @@ You will need to follow 4 steps:
  ```
 1. Clone Cloud Foundry release from https://github.com/cloudfoundry/cf-release
 1. Upload release from `cf-release` folder: `bosh upload release releases/cf-200.yml` (use latest or desired version)
-1. 
+1. Go to the `manifests-small` folder of this repo and fill in the secrets: `cp secrets.example.yml secrets.yml`
+1. Run `./generate_deployment_manifest > manifest.yml`
+1. Set deployment target: `bosh deployment ./manifest.yml`
+1. Deploy Cloud Foundry: `bosh deploy`
