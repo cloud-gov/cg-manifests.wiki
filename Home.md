@@ -36,3 +36,15 @@ You will need to follow 4 steps:
 1. Download the stemcell by running `bosh download public stemcell light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz`
 1. Set the deployment by running: `bosh micro deployment ./manifest.yml`
 1. Deploy microbosh: `bosh micro deploy ./light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz`
+
+
+### 3 - Deploying Bosh
+
+1. Target microbosh: `bosh target 10.10.1.6` (default username and pass: admin/admin)
+1. Find latest Regular and HVM Ubuntu light stemcells from: 
+1. Upload stemcells:
+
+```
+bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-ubuntu-trusty-go_agent.tgz
+bosh upload stemcell https://s3.amazonaws.com/bosh-jenkins-artifacts/bosh-stemcell/aws/light-bosh-stemcell-2847-aws-xen-hvm-ubuntu-trusty-go_agent.tgz
+```
