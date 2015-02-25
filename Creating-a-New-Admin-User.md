@@ -16,14 +16,14 @@ The [User Account and Authentication server](https://github.com/cloudfoundry/uaa
 #### Procedure:
 
 1. [Installing the UAA CLI](#installing-the-uaa-cli)
-1. [Specifying the UAA Target]()
-1. [Obtaining A Token]()
-1. [Confirming Authorization]()
-1. [Missing Permissions]()
-1. [Creating A New User]()
-1. [Adding User Permissions]()
-1. [Confirming Creation]()
-1. [Additional Resources]()
+1. [Specifying the UAA Target](#specifying-the-uaa-target)
+1. [Obtaining A Token](#obtaining-a-token)
+1. [Confirming Authorization](#confirming-authorization)
+1. [Missing Permissions](#missing-permissions)
+1. [Creating A New User](#creating-a-new-user)
+1. [Adding User Permissions](#adding-permissions)
+1. [Confirming Creation](#confirming-creation)
+1. [Additional Resources](#additional-resources)
 
 ##### Installing the UAA CLI:
 
