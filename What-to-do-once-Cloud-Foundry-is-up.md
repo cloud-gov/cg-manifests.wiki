@@ -1,3 +1,4 @@
-## Create an admin user
+#### Preparing the Environment:
 
-Follow this guide to create an admin user for yourself: http://docs.cloudfoundry.org/adminguide/uaa-user-management.html#creating-admin-users
+- [Create An Admin User](https://github.com/18F/cloud-foundry-manifests/wiki/Creating-a-New-Admin-User)
+ 
