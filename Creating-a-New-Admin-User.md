@@ -15,7 +15,7 @@ The [User Account and Authentication server](https://github.com/cloudfoundry/uaa
 
 #### Procedure:
 
-1. [Installing the UAA CLI]()
+1. [Installing the UAA CLI](#Installing the UAA CLI)
 1. [Specifying the UAA Target]()
 1. [Obtaining A Token]()
 1. [Confirming Authorization]()
@@ -144,4 +144,6 @@ We can view information about the newly created user by filtering the output of 
 
 ##### Additional Resources:
 
-For more information on filtering see the [UAA API docs](https://github.com/cloudfoundry/uaa/blob/master/docs/UAA-APIs.rst#a-note-on-filtering).
+- For more information on filtering see the [UAA API docs](https://github.com/cloudfoundry/uaa/blob/master/docs/UAA-APIs.rst#a-note-on-filtering).
+
+- The Cloud Foundry documentation includes a comprehensive [guide to user creation and management via cf-uaac](http://docs.cloudfoundry.org/adminguide/uaa-user-management.html#creating-admin-users).
