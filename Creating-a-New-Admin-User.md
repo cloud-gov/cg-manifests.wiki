@@ -96,10 +96,10 @@ You’ll be prompted to provide an initial password.  Currently, we’re using f
 
 An admin user should be part of the four groups: `cloud_controller.admin`, `uaa.admin`, `scim.read` and `scim.write`. Add each with `uaac member add`.
 
-	uaac member add cloud_controller.admin first.last@gsa.gov
-uaac member add uaa.admin first.last@gsa.gov
-uaac member add scim.read first.last@gsa.gov
-uaac member add scim.write first.last@gsa.gov
+    uaac member add cloud_controller.admin first.last@gsa.gov
+    uaac member add uaa.admin first.last@gsa.gov
+    uaac member add scim.read first.last@gsa.gov
+    uaac member add scim.write first.last@gsa.gov
 
 ##### Confirming Creation:
 
