@@ -15,7 +15,7 @@ The [User Account and Authentication server](https://github.com/cloudfoundry/uaa
 
 #### Procedure:
 
-1. [Installing the UAA CLI](#Installing the UAA CLI)
+1. [Installing the UAA CLI](#installing-the-uaa-cli)
 1. [Specifying the UAA Target]()
 1. [Obtaining A Token]()
 1. [Confirming Authorization]()
