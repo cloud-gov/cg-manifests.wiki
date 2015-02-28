@@ -6,14 +6,14 @@ This guide covers the high level stops required to configure, deploy and add use
 
 The Cloud Foundry Admin UI provides a high level overview of metrics pulled from the Cloud Foundry UAA, Cloud Controller, NATS and databases.
 
-#### Prerequisites:
+#### Prerequisites
 
 - Knowledge of the secrets and other properties specified in the initial deployment manifest.
 - The [Spiff](https://github.com/cloudfoundry-incubator/spiff) templating tool.
 - The [uaac](https://github.com/cloudfoundry/cf-uaac) command line client.
 - A reachable CF UAA instance.
 
-#### Procedure:
+#### Procedure
 
 1. [Deployment](#deployment)
 1. [Configuration](#configuration)
