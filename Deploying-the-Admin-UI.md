@@ -42,7 +42,7 @@ As of this writing, instructions for deploying the Admin UI bosh release default
 		resource_pools:
 		update:
 
-1. Create a deployment manifest with spiff after sourcing the required properties from the properties mang
+1. Create a deployment manifest with spiff after sourcing the required properties into `admin-ui-properties.yml`. Source the required secrets from the `cf-secrets.yml` used during the initial deployment.
 
 		spiff merge templates/admin-ui-deployment.yml admin-ui-properties.yml /path/to/cf-secrets.yml > manifest.yml
 
