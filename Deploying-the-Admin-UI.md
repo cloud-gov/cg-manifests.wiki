@@ -44,7 +44,7 @@ As of this writing, instructions for deploying the Admin UI bosh release default
 
 1. Create a deployment manifest with spiff after sourcing the required properties from the properties mang
 
-		spiff merge admin-ui-properties.yml cf-secrets.yml > manifest.yml
+		spiff merge templates/admin-ui-deployment.yml admin-ui-properties.yml /path/to/cf-secrets.yml > manifest.yml
 
 1. Generate a deployment from the manifest.
 
